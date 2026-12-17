@@ -14,3 +14,23 @@ Zero-Playwright Apify Pay-Per-Event & Model Context Protocol (MCP) server for Eu
 5. **Dynamic Mark-Up & De Minimis Mass Threshold**: Calculates annual default mark-ups (`2026: 10%`, `2027: 20%`, `2028+: 30%`; Fertilizers `1%`) and alerts when annual imported mass crosses the `50`-tonne authorized CBAM declarant threshold.
 
 Disclaimer: Structural self-audit helper only; does not replace EU accredited verifier emission reports. Offline vault suite: <https://tryouraitools.com/kit/>.
+
+## Quick Install (`Claude Desktop / Cursor mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "eu-cbam-definitive-xml-mcp": {
+      "command": "node",
+      "args": ["src/main.mjs", "--mcp-stdio"],
+      "cwd": "/path/to/eu-cbam-definitive-xml-mcp"
+    }
+  }
+}
+```
+
+## Verify Locally
+
+```bash
+npm test
+```
