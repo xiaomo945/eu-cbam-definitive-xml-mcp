@@ -1,5 +1,8 @@
 # EU CBAM Definitive Registry XML & Reg (EU) 2026/1740 Validator (MCP Server)
 
+> - 🧰 **Local Stdio MCP & All-Access Compliance Kit (`TryOurAITools` Track B)**: [`Complete /kit/`](https://tryouraitools.com/kit/) · [`BP1 All-Access Bundle ($149)`](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG)
+> - ⚡ **Run Local MCP Server (`stdio`)**: `git clone https://github.com/xiaomo945/eu-cbam-definitive-xml-mcp && cd eu-cbam-definitive-xml-mcp && node src/main.mjs --mcp-stdio` (`cbam-xml-validate`, `cbam-taric-precursor-check`)
+
 Zero-Playwright Apify Pay-Per-Event & Model Context Protocol (MCP) server for European Union Carbon Border Adjustment Mechanism (**CBAM Definitive Registry**) XML & CN/TARIC pre-flight auditing under **Commission Implementing Regulation (EU) 2026/1740**.
 
 ## Validation Capabilities
