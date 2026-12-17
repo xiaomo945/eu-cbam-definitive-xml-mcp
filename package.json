@@ -1,0 +1,31 @@
+{
+  "name": "eu-cbam-definitive-xml-mcp",
+  "version": "1.0.0",
+  "description": "Zero-Playwright Apify Pay-Per-Event & MCP Server validating EU CBAM Definitive Registry XML & Commission Implementing Regulation (EU) 2026/1740 rules.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://tryouraitools.com/kit/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/eu-cbam-definitive-xml-mcp.git"
+  },
+  "scripts": {
+    "test": "node --test tests/test_actor.mjs",
+    "start": "node src/main.mjs",
+    "start:mcp-stdio": "node src/main.mjs --mcp-stdio"
+  },
+  "optionalDependencies": {
+    "apify": "^3.2.6"
+  },
+  "keywords": [
+    "eu cbam",
+    "cbam xml validator",
+    "reg 2026 1740",
+    "eori validator",
+    "carbon border tariff",
+    "sustainability mcp"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

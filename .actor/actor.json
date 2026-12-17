@@ -1,0 +1,30 @@
+{
+  "actorSpecification": 1,
+  "name": "eu-cbam-definitive-xml-mcp",
+  "title": "EU CBAM Definitive Registry XML & Reg (EU) 2026/1740 Validator (MCP Server)",
+  "description": "Zero-Playwright Apify Pay-Per-Event & MCP Server validating EU CBAM Definitive Registry <CBAMCommunication> / <CBAMReport> XML against Commission Implementing Regulation (EU) 2026/1740 (EORI, TARIC, precursor nodes & dynamic annual mark-ups).",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "payPerEvent": "./pay_per_event.json",
+  "mcpReady": true,
+  "defaultRunOptions": {
+    "memoryMbytes": 512,
+    "timeoutSecs": 180
+  },
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "EU CBAM XML & Precursor Validation Results",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": ["mode", "verdict", "reportingYear", "expectedDefaultMarkupPct", "eoriValid", "findings"]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "title": "EU CBAM Definitive XML Validator Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Audit Mode",
+      "type": "string",
+      "editor": "select",
+      "description": "Validate CBAMCommunication XML, audit TARIC/precursor items, or run batch_all.",
+      "enum": ["cbam-xml-validate", "cbam-taric-precursor-check", "batch_all"],
+      "default": "batch_all"
+    },
+    "reportingYear": {
+      "title": "Reporting Year (2026 = 10%, 2027 = 20%, 2028+ = 30%)",
+      "type": "integer",
+      "editor": "number",
+      "description": "CBAM reporting year used to calculate dynamic Reg (EU) 2026/1740 mark-up factors.",
+      "default": 2027
+    },
+    "eoriNumber": {
+      "title": "Authorized CBAM Declarant EORI Number",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Member State 2-letter ISO code + 1..15 alphanumeric characters (e.g. DE123456789012345).",
+      "default": "DE123456789012345"
+    },
+    "cbamXml": {
+      "title": "CBAM Registry XML Snippet",
+      "type": "string",
+      "editor": "textarea",
+      "description": "XML payload with <CBAMCommunication> or <CBAMReport> root element.",
+      "default": "<CBAMCommunication><DeclarantEORI>DE123456789012345</DeclarantEORI><ReportingYear>2027</ReportingYear><GoodItem><Sector>IRON_AND_STEEL</Sector><CNCode>72085120</CNCode><ProductionRouteID>EAF_SCRAP</ProductionRouteID><BaseSpecificEmbeddedEmissions>1.42</BaseSpecificEmbeddedEmissions></GoodItem></CBAMCommunication>"
+    },
+    "goodsItems": {
+      "title": "Imported Goods & Precursor Array",
+      "type": "array",
+      "editor": "json",
+      "description": "Array of { cnCode, taricSubCode, netMassTonnes, sector, hasPrecursors, precursorEmissionsIncluded }.",
+      "default": [
+        { "cnCode": "72085120", "taricSubCode": "7208512000", "netMassTonnes": 65.4, "sector": "IRON_AND_STEEL", "hasPrecursors": true, "precursorEmissionsIncluded": true }
+      ]
+    }
+  },
+  "required": []
+}

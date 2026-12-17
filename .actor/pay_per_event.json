@@ -1,0 +1,21 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "currency": "USD",
+  "events": {
+    "actor-start": {
+      "eventTitle": "Actor run or MCP session startup",
+      "eventDescription": "Charged once per Actor execution or MCP server initialization.",
+      "eventPriceUsd": 0.0005
+    },
+    "cbam-xml-validate": {
+      "eventTitle": "EU CBAM XML & EORI Validation",
+      "eventDescription": "Validates <CBAMCommunication>/<CBAMReport> XML structure, DeclarantEORI, deprecated pre-markup tags & Reg 2026/1740 rules.",
+      "eventPriceUsd": 0.005
+    },
+    "cbam-taric-precursor-check": {
+      "eventTitle": "EU CBAM CN/TARIC, Precursors & 50-Tonne De Minimis Audit",
+      "eventDescription": "Audits 8-10 digit CN/TARIC granularity, complex goods precursor emissions, dynamic mark-ups & >=50t declarant thresholds.",
+      "eventPriceUsd": 0.004
+    }
+  }
+}

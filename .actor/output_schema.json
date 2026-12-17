@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "EU CBAM XML Validation Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "CBAM Validation Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
