@@ -4,7 +4,7 @@
 
 > 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/eu-cbam-definitive-xml-mcp](https://glama.ai/mcp/servers/xiaomo945/eu-cbam-definitive-xml-mcp).
 
-> - 🧰 **Offline Pro Kits (`One-Time Commercial License` · `TryOurAITools` Track B)**: [**`CB2` EU CBAM Definitive Registry XML Kit (`$89` Creem)**](https://www.creem.io/product/prod_79UogJOSU74pupGQTQ3ou5) · [**`BP1` All-Access Bundle (`$149` Creem)**](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG) · [`Complete /kit/`](https://tryouraitools.com/kit/)
+> - 🧰 **Offline Pro Kits (`One-Time Commercial License` · `TryOurAITools` Track B)**: [**`CB2` EU CBAM Definitive Registry XML Kit (`$89` Creem)**](https://www.creem.io/product/prod_79UogJOSU74pupGQTQ3ou5) · [**`BP1` All-Access Bundle (`$149` Creem)**](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG) · [`Complete /kit/`](https://tryouraitools.com/kit/) · [📺 30s Demo Video (`MP4`)](https://github.com/xiaomo945/eu-cbam-definitive-xml-mcp/releases/download/v1.0.0/B2B_Short_03_EU_CBAM_XML_1080x1920_60fps.mp4)
 > - ⚡ **Run Local MCP Server (`stdio` · Zero Upload)**: `git clone https://github.com/xiaomo945/eu-cbam-definitive-xml-mcp && cd eu-cbam-definitive-xml-mcp && node src/main.mjs --mcp-stdio` (`cbam-xml-validate`, `cbam-taric-precursor-check`)
 
 Zero-Playwright Apify Pay-Per-Event & Model Context Protocol (MCP) server for European Union Carbon Border Adjustment Mechanism (**CBAM Definitive Registry**) XML & CN/TARIC pre-flight auditing under **Commission Implementing Regulation (EU) 2026/1740**.
